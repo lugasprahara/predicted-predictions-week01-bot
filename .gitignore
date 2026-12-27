@@ -1,0 +1,11 @@
+# secrets and local runtime state: never commit
+.env
+*.key
+*api_key*
+*secret*
+state.json
+*.jsonl
+__pycache__/
+*.pyc
+.venv/
+output/
